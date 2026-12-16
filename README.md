@@ -1,6 +1,12 @@
 # Send to Jules — AI Coding Assistant Launcher
 
+[![Release Chrome Web Store Package](https://github.com/Toncek/SendToJules/actions/workflows/release-package.yml/badge.svg)](https://github.com/Toncek/SendToJules/actions/workflows/release-package.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white)
+
 An advanced, zero-build Chrome & Brave extension (Manifest V3) for integrating browser workflows with the Google Jules REST API.
+
+> **Live Portfolio Showcase:** [Explore this project and more apps](https://toncek.github.io/anton_skapik_cv/apps/)
 
 ## Features
 * **Send Selected Text:** Easily send highlighted text from any webpage directly to Jules.
